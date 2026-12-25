@@ -272,8 +272,7 @@ edge-ai-smart-rover/
 │   ├── HARDWARE_SETUP.md           # Wiring, pinout, Raspberry Pi OS & safety guide
 │   ├── GOOGLE_SHEETS_SETUP.md      # Google Cloud Service Account setup
 │   ├── GITHUB_GUIDE.md             # Beginner-to-pro GitHub create/push/access guide
-│   ├── images/                     # Optimized photos, diagrams & SVG pinout
-│   └── reports/Phase1_Synopsis.pdf # Academic synopsis report
+│   └── images/                     # Optimized photos, diagrams & SVG pinout
 ├── src/
 │   ├── config.py                   # Typed YAML config loader + env overrides
 │   ├── models.py                   # Domain dataclasses & enums
@@ -305,21 +304,17 @@ edge-ai-smart-rover/
 - **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** — Deep-dive system architecture, thread model, latency budget, power tree, and roadmap.
 - **[docs/HARDWARE_SETUP.md](docs/HARDWARE_SETUP.md)** — Complete physical wiring, Raspberry Pi setup, calibration, and LiPo safety checklist.
 - **[docs/GOOGLE_SHEETS_SETUP.md](docs/GOOGLE_SHEETS_SETUP.md)** — Step-by-step Google Sheets API & service account setup.
-- **[docs/reports/Phase1_Synopsis.pdf](docs/reports/Phase1_Synopsis.pdf)** — Phase 1 project synopsis.
 
 ---
 
 ## 👥 Project Team
 
-**BMS Institute of Technology and Management (BMSIT&M)**  
-*Department of Electronics and Communication Engineering* (An Autonomous Institution Affiliated to VTU), Bengaluru – 560119 • Academic Year **2025–2026**
+*Department of Electronics and Communication Engineering* • Academic Year **2025–2026**
 
 | Member Name | USN |
 | --- | --- |
 | **Santhosh Kumar P** | `1HK23EC146` |
 | **Shree Balaji R** | `1HK23EC157` |
-
-**Project Guide:** **Dr. Suryakanth B M**, Assistant Professor, Department of ECE, BMSIT&M
 
 ---
 
