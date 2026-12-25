@@ -52,7 +52,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install -y python3-venv python3-pip libgpiod2 libopenblas-dev git
 
 # 2. Clone repository
-git clone https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover.git
+git clone https://github.com/sk-networks/edge-ai-smart-rover.git
 cd edge-ai-smart-rover
 
 # 3. Create virtual environment & install dependencies

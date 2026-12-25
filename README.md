@@ -208,7 +208,7 @@ Row-wise field telemetry logs automatically to **Google Sheets** (`Timestamp`, `
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover.git
+git clone https://github.com/sk-networks/edge-ai-smart-rover.git
 cd edge-ai-smart-rover
 ```
 

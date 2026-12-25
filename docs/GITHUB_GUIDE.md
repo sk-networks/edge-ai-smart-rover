@@ -19,7 +19,7 @@ This step-by-step guide walks you through **everything** from creating your GitH
 4. Click **Create repository**.
 5. Copy the HTTPS URL shown on the screen, for example:
    ```text
-   https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover.git
+   https://github.com/sk-networks/edge-ai-smart-rover.git
    ```
 
 ---
@@ -63,7 +63,7 @@ git init -b main
 git add .
 git status
 git commit -m "feat: initial release of Edge-AI Smart Rover codebase, docs, and dashboard"
-git remote add origin https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover.git
+git remote add origin https://github.com/sk-networks/edge-ai-smart-rover.git
 git push -u origin main
 ```
 
@@ -106,12 +106,12 @@ Recommended commit prefixes (Conventional Commits):
 
 ### A. On the Web (Share with Faculty / Recruiters / Teammates)
 ```text
-https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover
+https://github.com/sk-networks/edge-ai-smart-rover
 ```
 
 ### B. Clone on Another Laptop or Raspberry Pi
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover.git
+git clone https://github.com/sk-networks/edge-ai-smart-rover.git
 cd edge-ai-smart-rover
 ```
 
@@ -151,7 +151,7 @@ Your `dashboard/` folder is pure HTML/CSS/JS — zero build step needed!
    - Then in **Settings → Pages → Branch**, select **`gh-pages`** and **`/ (root)`** → click **Save**.
 3. Within ~60 seconds, your live dashboard will be online at:
    ```text
-   https://<YOUR_USERNAME>.github.io/edge-ai-smart-rover/
+   https://sk-networks.github.io/edge-ai-smart-rover/
    ```
 
 ---
@@ -177,7 +177,7 @@ Then open GitHub → click **Compare & pull request** → verify the green **CI*
 
 | Error Message | Fix |
 | --- | --- |
-| `remote origin already exists` | `git remote set-url origin https://github.com/<YOUR_USERNAME>/edge-ai-smart-rover.git` |
+| `remote origin already exists` | `git remote set-url origin https://github.com/sk-networks/edge-ai-smart-rover.git` |
 | `failed to push some refs` | Remote has newer commits (e.g. you checked "Add README"). Run `git pull origin main --rebase` then `git push -u origin main`. |
 | `GH001: Large files detected` | A file >100 MB was committed. Remove it with `git rm --cached <file>`, add it to `.gitignore`, amend commit, and push. |
 | `Permission denied (publickey)` | Switch to HTTPS URL or configure SSH keys in GitHub Settings → SSH and GPG keys. |
