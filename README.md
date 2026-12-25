@@ -309,7 +309,8 @@ edge-ai-smart-rover/
 
 ## 👥 Project Team
 
-*Department of Electronics and Communication Engineering* • Academic Year **2025–2026**
+**HKBK College of Engineering**  
+*Department of Electronics and Communication Engineering*, Bengaluru – 560045 • Academic Year **2025–2026**
 
 | Member Name | USN |
 | --- | --- |
