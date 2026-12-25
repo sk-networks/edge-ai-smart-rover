@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-ai-smart-rover"
+version = "1.0.0"
+description = "Autonomous 6WD Edge-AI rover for crop health monitoring and severity-based variable-rate spraying."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Preetham N" },
+  { name = "Sachin Huli" },
+  { name = "Shreeshail Singare" },
+  { name = "Susheel Kumar S" },
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

@@ -1,0 +1,14 @@
+# Roboflow Tomato Crop Health & Ripeness Dataset (YOLOv8 Format)
+# Replace `path` with your extracted dataset directory before training.
+
+path: ../datasets/tomato-health-ripeness
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names:
+  0: HEALTHY
+  1: RIPED
+  2: UNHEALTHY
+  3: UNRIPED

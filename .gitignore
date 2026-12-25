@@ -1,0 +1,95 @@
+# =============================================================================
+# Edge-AI Powered Smart Rover — .gitignore
+# =============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.Python
+build/
+dist/
+wheels/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+conda-env/
+
+# --- Secrets & Credentials (NEVER COMMIT!) ---
+.env
+.env.*
+!.env.example
+config/google_credentials.json
+credentials.json
+service_account*.json
+*.pem
+*.key
+secrets/
+
+# --- Machine Learning Models & Large Weights ---
+# Host large .pt / .onnx / .engine weights via GitHub Releases or Hugging Face
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.engine
+models/*.tflite
+weights/
+runs/
+training/runs/
+wandb/
+
+# --- Datasets & Captured Field Media ---
+datasets/
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- Large Local Presentation / Draft Files ---
+# Optimized visual assets are stored in docs/images/ instead
+*.pptx
+*.ppt
+*.keynote
+~$*.docx
+~$*.pptx
+~$*.xlsx
+Edge-AI Powered Smart Rover for Variable Rate Spraying and Crop Health Monitoring”.pdf
+
+# --- Runtime Logs & Telemetry Cache ---
+logs/
+*.log
+telemetry_queue.jsonl
+telemetry_local.csv
+dashboard/live_data.json
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# --- Node (if adding frontend build tooling later) ---
+node_modules/
+npm-debug.log*

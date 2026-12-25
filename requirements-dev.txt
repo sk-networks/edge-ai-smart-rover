@@ -1,0 +1,9 @@
+# Development, Testing & Training Dependencies
+pytest>=8.0.0
+ruff>=0.4.0
+
+# Optional: Uncomment when training YOLOv8 on a GPU workstation
+# ultralytics>=8.2.0
+# roboflow>=1.1.0
+# onnx>=1.16.0
+# onnxslim>=0.1.31

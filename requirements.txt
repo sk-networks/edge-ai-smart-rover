@@ -1,0 +1,9 @@
+# Core Edge-AI & Computer Vision Dependencies (Cross-Platform)
+PyYAML>=6.0.1
+numpy>=1.26.0
+opencv-python>=4.9.0
+onnxruntime>=1.17.0
+
+# Cloud Telemetry (Google Sheets)
+gspread>=6.1.0
+google-auth>=2.29.0

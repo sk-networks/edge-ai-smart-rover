@@ -1,0 +1,74 @@
+# =============================================================================
+# Edge-AI Powered Smart Rover — Runtime Configuration
+# Target Hardware: Raspberry Pi 4B (4 GB / 8 GB) + 6WD Chassis + L298N + Relay
+# =============================================================================
+
+model:
+  path: "models/best.onnx"
+  input_size: 640
+  confidence_threshold: 0.35
+  nms_iou_threshold: 0.45
+  classes:
+    - "HEALTHY"
+    - "RIPED"
+    - "UNHEALTHY"
+    - "UNRIPED"
+  # Filter false-positive boxes by normalized area & aspect ratio (w/h)
+  min_box_area_ratio: 0.0008   # 0.08% of frame area
+  max_box_area_ratio: 0.60     # 60% of frame area
+  min_aspect_ratio: 0.15
+  max_aspect_ratio: 6.50
+  num_threads: 3               # Reserve 1 of 4 Cortex-A72 cores for capture/control
+
+camera:
+  device_index: 0
+  width: 640
+  height: 480
+  fps: 30
+
+spray:
+  # 3-of-5 sliding window confirmation gate
+  history_size: 5
+  min_samples: 3
+  min_unhealthy_hits: 3
+  min_infection_ratio_pct: 15.0
+  # Variable-rate spray duration: T = min_sec + (max_sec - min_sec) * (p - p_min) / (100 - p_min)
+  min_duration_sec: 1.0
+  max_duration_sec: 5.0
+  # Relay (binary ON-time dose) or MOSFET (optional future PWM upgrade)
+  mode: "relay"
+  active_high: true
+
+motion:
+  motor_pwm_freq_hz: 1000
+  drive_duty_cycle: 40.0
+  stop_settle_sec: 0.3
+  cooldown_sec: 2.0
+  control_loop_sleep_sec: 0.005
+
+gpio:
+  # BCM pin numbering
+  left_ena: 12
+  left_in1: 23
+  left_in2: 24
+  right_enb: 13
+  right_in3: 27
+  right_in4: 22
+  pump_pin: 18
+  dht_pin: 4
+  dht_sensor: "DHT11"          # "DHT11" or "DHT22"
+  soil_moisture_do_pin: 17
+  soil_wet_is_low: true        # Standard LM393 comparator DO outputs LOW when wet
+
+telemetry:
+  enabled: true
+  poll_interval_sec: 2.0
+  upload_interval_sec: 30.0
+  local_log_path: "logs/telemetry_local.csv"
+  offline_queue_path: "logs/telemetry_queue.jsonl"
+  google_sheets:
+    enabled: false
+    credentials_path: "config/google_credentials.json"
+    spreadsheet_id: ""
+    worksheet_name: "Sheet1"
+  default_row_id: "Row 1"
