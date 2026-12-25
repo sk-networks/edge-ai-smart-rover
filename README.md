@@ -316,10 +316,8 @@ edge-ai-smart-rover/
 
 | Member Name | USN |
 | --- | --- |
-| **Preetham N** | `1BY23EC079` |
-| **Sachin Huli** | `1BY23EC088` |
-| **Shreeshail Singare** | `1BY23EC100` |
-| **Susheel Kumar S** | `1BY23EC110` |
+| **Santhosh Kumar P** | `1HK23EC146` |
+| **Shree Balaji R** | `1HK23EC157` |
 
 **Project Guide:** **Dr. Suryakanth B M**, Assistant Professor, Department of ECE, BMSIT&M
 

@@ -10,10 +10,8 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [
-  { name = "Preetham N" },
-  { name = "Sachin Huli" },
-  { name = "Shreeshail Singare" },
-  { name = "Susheel Kumar S" },
+  { name = "Santhosh Kumar P" },
+  { name = "Shree Balaji R" },
 ]
 
 [tool.pytest.ini_options]
